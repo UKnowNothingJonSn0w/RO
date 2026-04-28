@@ -1,0 +1,9 @@
+
+train: 
+- C:\Code\MW\Dataset\train\images
+
+val: 
+- C:\Code\MW\Dataset\test\images
+
+nc: 1
+names: ['Plates']
